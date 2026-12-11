@@ -89,7 +89,7 @@ public class YoutubeAPI: NSObject {
                     return
                 }
 
-                // Decoding the response from `data` and handle DecodingError if occured.
+                // Decoding the response from `data` and handle DecodingError if occurred.
                 do {
                     let decoder = JSONDecoder()
                     result = .success(try decoder.decode(T.Response.self, from: data))
